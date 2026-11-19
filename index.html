@@ -5,6 +5,7 @@
 <script src="https://ttokjaetv.github.io/member-lock.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>미국주식 원화 수익률 계산기 · 똑재TV</title>
+<link rel="icon" href="/favicon.ico">
 <meta name="description" content="달러로는 +10%인데 원화로는 왜 +3%일까? 미국주식 수익률을 주가 효과·환율 효과·교차 효과로 나누고, 본전 환율·본전 주가, 환율 시나리오까지 계산합니다.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
@@ -322,6 +323,8 @@
   .dl-btn { font-family: inherit; font-size: 13px; font-weight: 700; padding: 8px 14px; border-radius: 999px; border: 1.5px solid var(--accent, #D9542B); background: #FBF7F0; color: var(--accent, #D9542B); cursor: pointer; line-height: 1.2; }
   .dl-btn:hover { background: var(--accent, #D9542B); color: #fff; }
   .dl-note { font-size: 12px; color: #8B7B6B; font-weight: 600; word-break: keep-all; }
+  .scroll-hint { display: none; margin: 12px 0 -8px; text-align: center; font-size: 12px; font-weight: 700; color: var(--ink-mute); }
+  @media (max-width: 530px) { .scroll-hint { display: block; } }
 </style>
 </head>
 <body>
@@ -578,6 +581,7 @@
       <button type="button" class="dl-btn" id="dl-xlsx" data-member-click="엑셀 내려받기">엑셀(.xlsx) 내려받기</button>
       <span class="dl-note">엑셀에는 환율 시나리오 표와 수익 분해 표가 함께 들어갑니다 (원 단위 숫자 · 세전)</span>
     </div>
+    <p class="scroll-hint" aria-hidden="true">← 옆으로 밀어 보세요 →</p>
     <div class="table-wrap">
       <table class="data-table scen-table">
         <thead>
